@@ -48,6 +48,12 @@ func modifyOriginal(arr *[3]int) {
 	arr[0] = 99 // Go automatically dereferences (*arr)[0]
 }
 
+func printAll(items []int) {
+	items[0] = 99
+	fmt.Println(items)
+}
+
+
 func main(){
 
 	var s []int // uninitialized slice, nil slice
@@ -98,4 +104,9 @@ func main(){
 
 	modifyOriginal(&nums)
 	fmt.Println("After modifyOriginal:", nums) // [99 20 30] (Changed!)
+
+	arr := [3]int{10, 20, 30}
+	printAll(arr[:]) // arr[:] creates a slice pointing directly to arr!
+	fmt.Println(arr) // [99 20 30]
+
 }
