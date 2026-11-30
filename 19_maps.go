@@ -79,6 +79,12 @@ func main() {
 	_, ok := m["k2"]
 	fmt.Println("ok:", ok)
 
+	if v, ok := m["k1"]; ok {
+		fmt.Println("v:", v)
+	}else {
+		fmt.Println("k1 not found")
+	}
+
 	//looping through a map with `range` returns two values
 	// for each iteration: the key and the value.
 	for k, v := range m {

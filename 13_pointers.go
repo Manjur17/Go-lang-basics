@@ -26,6 +26,10 @@ func zeroptr(iptr *int) {
 }
 
 func main() {
+	str := "Hello, World!"
+	var ptr *string = &str
+	fmt.Println("Value of str:", str, "Address of str:", &str, "Value of ptr:", ptr, "Dereferenced value of ptr:", *ptr)
+	
 	x := 42
 	s := &x         // '&' gets the memory address of x
 	*s = 100        // '*' dereferences s to modify x directly
