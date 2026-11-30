@@ -39,7 +39,7 @@ func main() {
 
 	// If you specify the index with `:`, the elements in between will be zeroed.
 	b = [...]int{100, 3: 400, 500}
-	fmt.Println("idx:", b)
+	fmt.Println("idx:", b) // [100 0 0 400 500]
 
 	// Array types are one-dimensional, but you can
 	// compose types to build multi-dimensional data
