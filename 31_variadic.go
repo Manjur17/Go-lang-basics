@@ -25,7 +25,7 @@ func main() {
 
 	// Variadic functions can be called in the usual way
 	// with individual arguments.
-	sum(1, 2)
+	sum(1, 2) //only int arguments can be passed to the variadic function, as it is defined to accept only int type arguments.
 	sum(1, 2, 3)
 
 	// If you already have multiple args in a slice,
