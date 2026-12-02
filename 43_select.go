@@ -6,8 +6,8 @@ import (
 )
 
 func defaultCase() {
-	tick := time.Tick(100 * time.Millisecond)
-	boom := time.After(500 * time.Millisecond)
+	tick := time.Tick(100 * time.Millisecond) //tick is a channel that will send the time with a period of 100ms
+	boom := time.After(500 * time.Millisecond) //boom is a channel that will send the time after 500ms
 	for {
 		select {
 		case <-tick:
