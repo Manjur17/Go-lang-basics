@@ -1,14 +1,11 @@
 package main
 
 import (
-	"fmt"
-	"my-go-app/calculator"
-	"math/rand"
+	"log"
+	"net/http"
 )
 
-func main(){
-	var result int = calculator.Add(5, 3)
-	res := calculator.Subtract(20, 10)
-	fmt.Println("The result of addition is:", result, res)
-	fmt.Println("Random number:", rand.Intn(100))
+func main() {
+	log.Println("Starting server at http://localhost:8080")
+	log.Fatal(http.ListenAndServe(":8080", newRouter()))
 }
